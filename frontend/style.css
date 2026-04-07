@@ -1,0 +1,15 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+input, select, button {
+  margin: 5px;
+  padding: 8px;
+}
+
+#results p {
+  background: #f2f2f2;
+  padding: 10px;
+  border-radius: 5px;
+}
