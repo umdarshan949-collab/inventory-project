@@ -10,7 +10,7 @@ async function search() {
   const maxPrice = document.getElementById("maxPrice").value
   const sort = document.getElementById("sort").value
 
-  const url = `http://localhost:3000/search?q=${q}&category=${category}&minPrice=${minPrice}&maxPrice=${maxPrice}`
+  const url = `https://inventory-project-2-exky.onrender.com/search?q=${q}&category=${category}&minPrice=${minPrice}&maxPrice=${maxPrice}`
 
   const resultsDiv = document.getElementById("results")
 
