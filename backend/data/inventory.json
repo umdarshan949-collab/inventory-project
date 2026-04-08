@@ -1,72 +1,30 @@
 [
-  {
-    "id": 1,
-    "productName": "Office Chair",
-    "category": "Furniture",
-    "price": 120,
-    "supplier": "ABC Traders"
-  },
-  {
-    "id": 2,
-    "productName": "Wooden Desk",
-    "category": "Furniture",
-    "price": 250,
-    "supplier": "Home Supplies"
-  },
-  {
-    "id": 3,
-    "productName": "Laptop",
-    "category": "Electronics",
-    "price": 800,
-    "supplier": "Tech Corp"
-  },
-  {
-    "id": 4,
-    "productName": "Mouse",
-    "category": "Electronics",
-    "price": 20,
-    "supplier": "Tech Corp"
-  },
-  {
-    "id": 5,
-    "productName": "Notebook",
-    "category": "Stationery",
-    "price": 5,
-    "supplier": "Paper World"
-  },
-  {
-    "id": 6,
-    "productName": "Pen Pack",
-    "category": "Stationery",
-    "price": 10,
-    "supplier": "Paper World"
-  },
-  {
-    "id": 7,
-    "productName": "Dining Table",
-    "category": "Furniture",
-    "price": 500,
-    "supplier": "Home Supplies"
-  },
-  {
-    "id": 8,
-    "productName": "Headphones",
-    "category": "Electronics",
-    "price": 150,
-    "supplier": "Sound Hub"
-  },
-  {
-    "id": 9,
-    "productName": "Bookshelf",
-    "category": "Furniture",
-    "price": 200,
-    "supplier": "ABC Traders"
-  },
-  {
-    "id": 10,
-    "productName": "Marker Set",
-    "category": "Stationery",
-    "price": 15,
-    "supplier": "Paper World"
-  }
+  { "id": 1, "productName": "Office Chair", "category": "Furniture", "price": 120, "supplier": "ABC Traders" },
+  { "id": 2, "productName": "Wooden Desk", "category": "Furniture", "price": 250, "supplier": "Home Supplies" },
+  { "id": 3, "productName": "Laptop", "category": "Electronics", "price": 800, "supplier": "Tech Corp" },
+  { "id": 4, "productName": "Mouse", "category": "Electronics", "price": 20, "supplier": "Tech Corp" },
+  { "id": 5, "productName": "Notebook", "category": "Stationery", "price": 5, "supplier": "Paper World" },
+  { "id": 6, "productName": "Pen Pack", "category": "Stationery", "price": 10, "supplier": "Paper World" },
+  { "id": 7, "productName": "Dining Table", "category": "Furniture", "price": 500, "supplier": "Home Supplies" },
+  { "id": 8, "productName": "Headphones", "category": "Electronics", "price": 150, "supplier": "Sound Hub" },
+  { "id": 9, "productName": "Bookshelf", "category": "Furniture", "price": 200, "supplier": "ABC Traders" },
+  { "id": 10, "productName": "Marker Set", "category": "Stationery", "price": 15, "supplier": "Paper World" },
+
+  { "id": 11, "productName": "Gaming Keyboard", "category": "Electronics", "price": 120, "supplier": "Tech Corp" },
+  { "id": 12, "productName": "LED Monitor", "category": "Electronics", "price": 300, "supplier": "Display Hub" },
+  { "id": 13, "productName": "Whiteboard", "category": "Stationery", "price": 45, "supplier": "Office Depot" },
+  { "id": 14, "productName": "Printer", "category": "Electronics", "price": 220, "supplier": "Print Solutions" },
+  { "id": 15, "productName": "Filing Cabinet", "category": "Furniture", "price": 180, "supplier": "ABC Traders" },
+
+  { "id": 16, "productName": "Desk Lamp", "category": "Furniture", "price": 35, "supplier": "Home Supplies" },
+  { "id": 17, "productName": "Sticky Notes", "category": "Stationery", "price": 8, "supplier": "Paper World" },
+  { "id": 18, "productName": "Router", "category": "Electronics", "price": 90, "supplier": "Net Gear" },
+  { "id": 19, "productName": "Coffee Table", "category": "Furniture", "price": 210, "supplier": "Home Supplies" },
+  { "id": 20, "productName": "Scissors", "category": "Stationery", "price": 12, "supplier": "Office Depot" },
+
+  { "id": 21, "productName": "USB Drive", "category": "Electronics", "price": 25, "supplier": "Tech Corp" },
+  { "id": 22, "productName": "Wall Clock", "category": "Furniture", "price": 40, "supplier": "Home Supplies" },
+  { "id": 23, "productName": "Calculator", "category": "Stationery", "price": 18, "supplier": "Office Depot" },
+  { "id": 24, "productName": "Tablet", "category": "Electronics", "price": 350, "supplier": "Tech Corp" },
+  { "id": 25, "productName": "Sofa", "category": "Furniture", "price": 900, "supplier": "Luxury Living" }
 ]
